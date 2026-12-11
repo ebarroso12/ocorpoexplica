@@ -1,0 +1,2290 @@
+[
+ {
+  "n": 1,
+  "curso": "PREP",
+  "id": "2115",
+  "mod": "Agendamento e Preparação para a Análise Corporal",
+  "t": "Preparação para a Análise Corporal",
+  "d": "6:22"
+ },
+ {
+  "n": 2,
+  "curso": "PREP",
+  "id": "2476",
+  "mod": "Agendamento e Preparação para a Análise Corporal",
+  "t": "Tutorial: Como Agendar Sua Análise Corporal",
+  "d": "3:34"
+ },
+ {
+  "n": 3,
+  "curso": "PREP",
+  "id": "2860",
+  "mod": "Pesquisa - Fotografia Inicial",
+  "t": "Pesquisa - Fotografia Inicial",
+  "d": ""
+ },
+ {
+  "n": 4,
+  "curso": "E0",
+  "id": "2029",
+  "mod": "E0 - Boas-Vindas",
+  "t": "Aula Inaugural com Juliano Barbosa",
+  "d": "3:03:50"
+ },
+ {
+  "n": 5,
+  "curso": "E0",
+  "id": "2033",
+  "mod": "APOSTILA - DIÁRIO DE BORDO",
+  "t": "Acessar a Apostila",
+  "d": ""
+ },
+ {
+  "n": 6,
+  "curso": "E0",
+  "id": "2481",
+  "mod": "APOSTILA - DIÁRIO DE BORDO",
+  "t": "Respostas - Exercícios do Diário de Bordo",
+  "d": ""
+ },
+ {
+  "n": 7,
+  "curso": "E0",
+  "id": "2290",
+  "mod": "FERRAMENTA MAPA DOS CARACTERES",
+  "t": "Acessar a ferramenta Mapa dos Caracteres",
+  "d": ""
+ },
+ {
+  "n": 8,
+  "curso": "E0",
+  "id": "2030",
+  "mod": "M1 - Comece por Aqui",
+  "t": "Ep. 01 - Um lugar de respostas",
+  "d": "7:58"
+ },
+ {
+  "n": 9,
+  "curso": "E0",
+  "id": "2031",
+  "mod": "M1 - Comece por Aqui",
+  "t": "Ep. 02 - Um convite do Elton para você",
+  "d": ""
+ },
+ {
+  "n": 10,
+  "curso": "E0",
+  "id": "2032",
+  "mod": "M1 - Comece por Aqui",
+  "t": "Ep. 03 - Você é quem você precisa ser",
+  "d": ""
+ },
+ {
+  "n": 11,
+  "curso": "E0",
+  "id": "2848",
+  "mod": "M1 - Comece por Aqui",
+  "t": "Ep. 04 - A Escada da Realização",
+  "d": ""
+ },
+ {
+  "n": 12,
+  "curso": "E1",
+  "id": "2483",
+  "mod": "E1 - FUNDAMENTOS E CONCEITOS",
+  "t": "Artigos Científicos publicados pelo OCE",
+  "d": ""
+ },
+ {
+  "n": 13,
+  "curso": "E1",
+  "id": "2851",
+  "mod": "E1 - FUNDAMENTOS E CONCEITOS",
+  "t": "MATERIAL DE APOIO COMPLEMENTAR - EIXO 1",
+  "d": ""
+ },
+ {
+  "n": 14,
+  "curso": "E1",
+  "id": "1939",
+  "mod": "M1 - Afinal, o que é a Análise Corporal?",
+  "t": "Ep. 01 - A Evolução da Análise Corporal",
+  "d": "11:54"
+ },
+ {
+  "n": 15,
+  "curso": "E1",
+  "id": "1942",
+  "mod": "M1 - Afinal, o que é a Análise Corporal?",
+  "t": "Ep. 02 - Qual a Proposta d’O Corpo Explica",
+  "d": "4:50"
+ },
+ {
+  "n": 16,
+  "curso": "E1",
+  "id": "1943",
+  "mod": "M1 - Afinal, o que é a Análise Corporal?",
+  "t": "Ep. 03 - Entendendo os Limites da Aplicação da Metodologia",
+  "d": "5:44"
+ },
+ {
+  "n": 17,
+  "curso": "E1",
+  "id": "1944",
+  "mod": "M1 - Afinal, o que é a Análise Corporal?",
+  "t": "Ep. 04 - Afinal, para que serve a Análise Corporal?",
+  "d": "7:29"
+ },
+ {
+  "n": 18,
+  "curso": "E1",
+  "id": "1945",
+  "mod": "M2 - Corpo e Mente: como se formam e se relacionam",
+  "t": "Ep. 01 - Entendendo o Visível e o Invisível",
+  "d": "4:12"
+ },
+ {
+  "n": 19,
+  "curso": "E1",
+  "id": "1946",
+  "mod": "M2 - Corpo e Mente: como se formam e se relacionam",
+  "t": "Ep. 02 - Introdução a Mielinização",
+  "d": "8:15"
+ },
+ {
+  "n": 20,
+  "curso": "E1",
+  "id": "1947",
+  "mod": "M2 - Corpo e Mente: como se formam e se relacionam",
+  "t": "Ep. 03 - A Abordagem Determinista",
+  "d": "9:21"
+ },
+ {
+  "n": 21,
+  "curso": "E1",
+  "id": "1948",
+  "mod": "M2 - Corpo e Mente: como se formam e se relacionam",
+  "t": "Ep. 04 - É possível manipular ou fabricar traços?",
+  "d": "9:11"
+ },
+ {
+  "n": 22,
+  "curso": "E1",
+  "id": "1949",
+  "mod": "M2 - Corpo e Mente: como se formam e se relacionam",
+  "t": "Ep. 05 - O quanto a genética interfere?",
+  "d": "8:15"
+ },
+ {
+  "n": 23,
+  "curso": "E1",
+  "id": "1950",
+  "mod": "M2 - Corpo e Mente: como se formam e se relacionam",
+  "t": "Ep. 06 - Entendendo o Sistema Límbico do Cérebro",
+  "d": "7:04"
+ },
+ {
+  "n": 24,
+  "curso": "E1",
+  "id": "1951",
+  "mod": "M2 - Corpo e Mente: como se formam e se relacionam",
+  "t": "Ep. 07 - A Lateralidade do Cérebro",
+  "d": "8:03"
+ },
+ {
+  "n": 25,
+  "curso": "E1",
+  "id": "1952",
+  "mod": "M3 - Os 5 traços de caracteres",
+  "t": "Ep. 01 - Introdução a Formação, Dor e Recurso",
+  "d": "8:46"
+ },
+ {
+  "n": 26,
+  "curso": "E1",
+  "id": "1953",
+  "mod": "M3 - Os 5 traços de caracteres",
+  "t": "Ep. 02 - Funcionamento dos traços combinados",
+  "d": "7:43"
+ },
+ {
+  "n": 27,
+  "curso": "E1",
+  "id": "1954",
+  "mod": "M3 - Os 5 traços de caracteres",
+  "t": "Ep. 03 - Necessidades básicas combinadas (controle e perfeição)",
+  "d": "10:15"
+ },
+ {
+  "n": 28,
+  "curso": "E1",
+  "id": "1955",
+  "mod": "M3 - Os 5 traços de caracteres",
+  "t": "Ep. 04 - Ordem de resposta (Pensar, Sentir e Agir)",
+  "d": "7:37"
+ },
+ {
+  "n": 29,
+  "curso": "E1",
+  "id": "1956",
+  "mod": "M3 - Os 5 traços de caracteres",
+  "t": "Ep. 05 - Polaridades (razão x emoção, fazer x façam por ele)",
+  "d": "7:19"
+ },
+ {
+  "n": 30,
+  "curso": "E1",
+  "id": "1957",
+  "mod": "M3 - Os 5 traços de caracteres",
+  "t": "Ep. 06 - Ambição",
+  "d": "15:18"
+ },
+ {
+  "n": 31,
+  "curso": "E1",
+  "id": "1958",
+  "mod": "M3 - Os 5 traços de caracteres",
+  "t": "Ep. 07 - Dependência Emocional",
+  "d": "12:17"
+ },
+ {
+  "n": 32,
+  "curso": "E1",
+  "id": "1959",
+  "mod": "M3 - Os 5 traços de caracteres",
+  "t": "Ep. 08 - O que interfere no Padrão de Funcionamento dos Traços?",
+  "d": "9:24"
+ },
+ {
+  "n": 33,
+  "curso": "E1",
+  "id": "1960",
+  "mod": "M3 - Os 5 traços de caracteres",
+  "t": "Ep. 09 - Consciência e Controle",
+  "d": "8:58"
+ },
+ {
+  "n": 34,
+  "curso": "E1",
+  "id": "1961",
+  "mod": "M3 - Os 5 traços de caracteres",
+  "t": "Ep. 10 - Comece olhando para você",
+  "d": "3:37"
+ },
+ {
+  "n": 35,
+  "curso": "E1",
+  "id": "1962",
+  "mod": "M4 - O Traço Esquizoide",
+  "t": "Episódio 01 - Momento, Dor Existencial e Recurso",
+  "d": "9:00"
+ },
+ {
+  "n": 36,
+  "curso": "E1",
+  "id": "1963",
+  "mod": "M4 - O Traço Esquizoide",
+  "t": "Episódio 02 - Estrutura Corporal",
+  "d": "8:33"
+ },
+ {
+  "n": 37,
+  "curso": "E1",
+  "id": "1964",
+  "mod": "M4 - O Traço Esquizoide",
+  "t": "Episódio 03 - Traço na Vida (Dor e Recurso)",
+  "d": "11:36"
+ },
+ {
+  "n": 38,
+  "curso": "E1",
+  "id": "1965",
+  "mod": "M4 - O Traço Esquizoide",
+  "t": "Episódio 04 - Ordem de resposta (Pensar, Sentir e Agir)",
+  "d": "4:54"
+ },
+ {
+  "n": 39,
+  "curso": "E1",
+  "id": "1966",
+  "mod": "M4 - O Traço Esquizoide",
+  "t": "Episódio 05 - Necessidades básicas combinadas (controle e perfeição)",
+  "d": "4:44"
+ },
+ {
+  "n": 40,
+  "curso": "E1",
+  "id": "1967",
+  "mod": "M4 - O Traço Esquizoide",
+  "t": "Episódio 06 - Polaridades (razão x emoção, fazer x façam por ele)",
+  "d": "4:38"
+ },
+ {
+  "n": 41,
+  "curso": "E1",
+  "id": "1968",
+  "mod": "M4 - O Traço Esquizoide",
+  "t": "Episódio 07 - Ambição",
+  "d": "8:34"
+ },
+ {
+  "n": 42,
+  "curso": "E1",
+  "id": "1969",
+  "mod": "M4 - O Traço Esquizoide",
+  "t": "Episódio 08 - Dependência Emocional",
+  "d": "8:33"
+ },
+ {
+  "n": 43,
+  "curso": "E1",
+  "id": "1970",
+  "mod": "M4 - O Traço Esquizoide",
+  "t": "Episódio 09 - Ambientes Favoráveis e Desfavoráveis",
+  "d": "6:47"
+ },
+ {
+  "n": 44,
+  "curso": "E1",
+  "id": "1971",
+  "mod": "M4 - O Traço Esquizoide",
+  "t": "Episódio 10 - Cuidados com o Traço (poupar e recompensar)",
+  "d": "7:20"
+ },
+ {
+  "n": 45,
+  "curso": "E1",
+  "id": "2055",
+  "mod": "M5 - O Traço Oral",
+  "t": "Episódio 01 - Momento, Dor Existencial e Recurso",
+  "d": "13:50"
+ },
+ {
+  "n": 46,
+  "curso": "E1",
+  "id": "2056",
+  "mod": "M5 - O Traço Oral",
+  "t": "Episódio 02 - Estrutura Corporal",
+  "d": "8:46"
+ },
+ {
+  "n": 47,
+  "curso": "E1",
+  "id": "2057",
+  "mod": "M5 - O Traço Oral",
+  "t": "Episódio 03 - Traço na Vida (Dor e Recurso)",
+  "d": "16:14"
+ },
+ {
+  "n": 48,
+  "curso": "E1",
+  "id": "2058",
+  "mod": "M5 - O Traço Oral",
+  "t": "Episódio 04 - Ordem de resposta (Pensar, Sentir e Agir)",
+  "d": "8:19"
+ },
+ {
+  "n": 49,
+  "curso": "E1",
+  "id": "2059",
+  "mod": "M5 - O Traço Oral",
+  "t": "Episódio 05 - Necessidades básicas combinadas (controle e perfeição)",
+  "d": "5:41"
+ },
+ {
+  "n": 50,
+  "curso": "E1",
+  "id": "2060",
+  "mod": "M5 - O Traço Oral",
+  "t": "Episódio 06 - Polaridades (razão x emoção, fazer x façam por ele)",
+  "d": "5:09"
+ },
+ {
+  "n": 51,
+  "curso": "E1",
+  "id": "2061",
+  "mod": "M5 - O Traço Oral",
+  "t": "Episódio 07 - Ambição",
+  "d": "6:58"
+ },
+ {
+  "n": 52,
+  "curso": "E1",
+  "id": "2062",
+  "mod": "M5 - O Traço Oral",
+  "t": "Episódio 08 - Dependência Emocional",
+  "d": "7:24"
+ },
+ {
+  "n": 53,
+  "curso": "E1",
+  "id": "2063",
+  "mod": "M5 - O Traço Oral",
+  "t": "Episódio 09 - Ambientes Favoráveis e Desfavoráveis",
+  "d": "7:46"
+ },
+ {
+  "n": 54,
+  "curso": "E1",
+  "id": "2064",
+  "mod": "M5 - O Traço Oral",
+  "t": "Episódio 10 - Cuidados com o Traço (poupar e recompensar)",
+  "d": "6:35"
+ },
+ {
+  "n": 55,
+  "curso": "E1",
+  "id": "2065",
+  "mod": "M6 - O Traço Psicopata",
+  "t": "Episódio 01 - Momento, Dor Existencial e Recurso",
+  "d": "11:39"
+ },
+ {
+  "n": 56,
+  "curso": "E1",
+  "id": "2066",
+  "mod": "M6 - O Traço Psicopata",
+  "t": "Episódio 02 - Estrutura Corporal",
+  "d": "8:18"
+ },
+ {
+  "n": 57,
+  "curso": "E1",
+  "id": "2067",
+  "mod": "M6 - O Traço Psicopata",
+  "t": "Episódio 03 - Traço na Vida (Dor e Recurso)",
+  "d": "7:58"
+ },
+ {
+  "n": 58,
+  "curso": "E1",
+  "id": "2068",
+  "mod": "M6 - O Traço Psicopata",
+  "t": "Episódio 04 - Ordem de resposta (Pensar, Sentir e Agir)",
+  "d": "4:54"
+ },
+ {
+  "n": 59,
+  "curso": "E1",
+  "id": "2069",
+  "mod": "M6 - O Traço Psicopata",
+  "t": "Episódio 05 - Necessidades básicas combinadas (controle e perfeição)",
+  "d": "5:46"
+ },
+ {
+  "n": 60,
+  "curso": "E1",
+  "id": "2070",
+  "mod": "M6 - O Traço Psicopata",
+  "t": "Episódio 06 - Polaridades (razão x emoção, fazer x façam por ele)",
+  "d": "5:51"
+ },
+ {
+  "n": 61,
+  "curso": "E1",
+  "id": "2071",
+  "mod": "M6 - O Traço Psicopata",
+  "t": "Episódio 07 - Ambição",
+  "d": "6:57"
+ },
+ {
+  "n": 62,
+  "curso": "E1",
+  "id": "2072",
+  "mod": "M6 - O Traço Psicopata",
+  "t": "Episódio 08 - Dependência Emocional",
+  "d": "6:55"
+ },
+ {
+  "n": 63,
+  "curso": "E1",
+  "id": "2073",
+  "mod": "M6 - O Traço Psicopata",
+  "t": "Episódio 09 - Ambientes Favoráveis e Desfavoráveis",
+  "d": "6:14"
+ },
+ {
+  "n": 64,
+  "curso": "E1",
+  "id": "2074",
+  "mod": "M6 - O Traço Psicopata",
+  "t": "Episódio 10 - Cuidados com o Traço (poupar e recompensar)",
+  "d": "7:00"
+ },
+ {
+  "n": 65,
+  "curso": "E1",
+  "id": "2075",
+  "mod": "M7 - O Traço Masoquista",
+  "t": "Episódio 01 - Momento, Dor Existencial e Recurso",
+  "d": "12:18"
+ },
+ {
+  "n": 66,
+  "curso": "E1",
+  "id": "2076",
+  "mod": "M7 - O Traço Masoquista",
+  "t": "Episódio 02 - Estrutura Corporal",
+  "d": "10:25"
+ },
+ {
+  "n": 67,
+  "curso": "E1",
+  "id": "2077",
+  "mod": "M7 - O Traço Masoquista",
+  "t": "Episódio 03 - Traço na Vida (Dor e Recurso)",
+  "d": "12:34"
+ },
+ {
+  "n": 68,
+  "curso": "E1",
+  "id": "2078",
+  "mod": "M7 - O Traço Masoquista",
+  "t": "Episódio 04 - Ordem de resposta (Pensar, Sentir e Agir)",
+  "d": "6:23"
+ },
+ {
+  "n": 69,
+  "curso": "E1",
+  "id": "2079",
+  "mod": "M7 - O Traço Masoquista",
+  "t": "Episódio 05 - Necessidades básicas combinadas (controle e perfeição)",
+  "d": "5:50"
+ },
+ {
+  "n": 70,
+  "curso": "E1",
+  "id": "2080",
+  "mod": "M7 - O Traço Masoquista",
+  "t": "Episódio 06 - Polaridades (razão x emoção, fazer x façam por ele)",
+  "d": "6:45"
+ },
+ {
+  "n": 71,
+  "curso": "E1",
+  "id": "2081",
+  "mod": "M7 - O Traço Masoquista",
+  "t": "Episódio 07 - Ambição",
+  "d": "7:44"
+ },
+ {
+  "n": 72,
+  "curso": "E1",
+  "id": "2082",
+  "mod": "M7 - O Traço Masoquista",
+  "t": "Episódio 08 - Dependência Emocional",
+  "d": "7:06"
+ },
+ {
+  "n": 73,
+  "curso": "E1",
+  "id": "2083",
+  "mod": "M7 - O Traço Masoquista",
+  "t": "Episódio 09 - Ambientes Favoráveis e Desfavoráveis",
+  "d": "6:13"
+ },
+ {
+  "n": 74,
+  "curso": "E1",
+  "id": "2084",
+  "mod": "M7 - O Traço Masoquista",
+  "t": "Episódio 10 - Cuidados com o Traço (poupar e recompensar)",
+  "d": "5:36"
+ },
+ {
+  "n": 75,
+  "curso": "E1",
+  "id": "2085",
+  "mod": "M8 - O Traço Rígido",
+  "t": "Episódio 01 - Momento, Dor Existencial e Recurso",
+  "d": "10:20"
+ },
+ {
+  "n": 76,
+  "curso": "E1",
+  "id": "2086",
+  "mod": "M8 - O Traço Rígido",
+  "t": "Episódio 02 - Estrutura Corporal",
+  "d": "12:05"
+ },
+ {
+  "n": 77,
+  "curso": "E1",
+  "id": "2087",
+  "mod": "M8 - O Traço Rígido",
+  "t": "Episódio 03 - Traço na Vida (Dor e Recurso)",
+  "d": "11:06"
+ },
+ {
+  "n": 78,
+  "curso": "E1",
+  "id": "2088",
+  "mod": "M8 - O Traço Rígido",
+  "t": "Episódio 04 - Ordem de resposta (Pensar, Sentir e Agir)",
+  "d": "4:55"
+ },
+ {
+  "n": 79,
+  "curso": "E1",
+  "id": "2089",
+  "mod": "M8 - O Traço Rígido",
+  "t": "Episódio 05 - Necessidades básicas combinadas (controle e perfeição)",
+  "d": "5:57"
+ },
+ {
+  "n": 80,
+  "curso": "E1",
+  "id": "2090",
+  "mod": "M8 - O Traço Rígido",
+  "t": "Episódio 06 - Polaridades (razão x emoção, fazer x façam por ele)",
+  "d": "5:40"
+ },
+ {
+  "n": 81,
+  "curso": "E1",
+  "id": "2091",
+  "mod": "M8 - O Traço Rígido",
+  "t": "Episódio 07 - Ambição",
+  "d": "8:11"
+ },
+ {
+  "n": 82,
+  "curso": "E1",
+  "id": "2092",
+  "mod": "M8 - O Traço Rígido",
+  "t": "Episódio 08 - Dependência Emocional",
+  "d": "10:47"
+ },
+ {
+  "n": 83,
+  "curso": "E1",
+  "id": "2093",
+  "mod": "M8 - O Traço Rígido",
+  "t": "Episódio 09 - Ambientes Favoráveis e Desfavoráveis",
+  "d": "4:45"
+ },
+ {
+  "n": 84,
+  "curso": "E1",
+  "id": "2094",
+  "mod": "M8 - O Traço Rígido",
+  "t": "Episódio 10 - Cuidados com o Traço (poupar e recompensar)",
+  "d": "6:04"
+ },
+ {
+  "n": 85,
+  "curso": "E1",
+  "id": "2012",
+  "mod": "M9 - Como ter uma relação madura com seus traços",
+  "t": "Episódio 01 - Recurso infantil x adulto",
+  "d": "6:50"
+ },
+ {
+  "n": 86,
+  "curso": "E1",
+  "id": "2013",
+  "mod": "M9 - Como ter uma relação madura com seus traços",
+  "t": "Episódio 02 - Como lidar com o desfavorável de forma adulta e madura",
+  "d": "5:00"
+ },
+ {
+  "n": 87,
+  "curso": "E1",
+  "id": "2014",
+  "mod": "M9 - Como ter uma relação madura com seus traços",
+  "t": "Episódio 03 - Continuar desenvolvendo e aperfeiçoando o recurso dos traços",
+  "d": "6:27"
+ },
+ {
+  "n": 88,
+  "curso": "E2",
+  "id": "2475",
+  "mod": "E2 - FORMAÇÃO TÉCNICA E PROFISSIONAL",
+  "t": "MATERIAL DE APOIO COMPLEMENTAR - EIXO 2",
+  "d": ""
+ },
+ {
+  "n": 89,
+  "curso": "E2",
+  "id": "2120",
+  "mod": "M1 - Pontuação: olhar o corpo para revelar a mente",
+  "t": "Ep. 01 - Iniciando a Formação Técnica e Profissional",
+  "d": "5:22"
+ },
+ {
+  "n": 90,
+  "curso": "E2",
+  "id": "2121",
+  "mod": "M1 - Pontuação: olhar o corpo para revelar a mente",
+  "t": "Ep. 02 - Introdução à Pontuação e Análise Corporal",
+  "d": "16:24"
+ },
+ {
+  "n": 91,
+  "curso": "E2",
+  "id": "3057",
+  "mod": "M1 - Pontuação: olhar o corpo para revelar a mente",
+  "t": "Ep. 03 - O Mapa de Caracteres",
+  "d": "13:46"
+ },
+ {
+  "n": 92,
+  "curso": "E2",
+  "id": "2122",
+  "mod": "M1 - Pontuação: olhar o corpo para revelar a mente",
+  "t": "Ep. 04 - Lateralidade na Pontuação",
+  "d": ""
+ },
+ {
+  "n": 93,
+  "curso": "E2",
+  "id": "2123",
+  "mod": "M1 - Pontuação: olhar o corpo para revelar a mente",
+  "t": "Ep. 05 - O Corpo do Homem",
+  "d": ""
+ },
+ {
+  "n": 94,
+  "curso": "E2",
+  "id": "2124",
+  "mod": "M1 - Pontuação: olhar o corpo para revelar a mente",
+  "t": "Ep. 06 - O Corpo da Mulher",
+  "d": ""
+ },
+ {
+  "n": 95,
+  "curso": "E2",
+  "id": "2125",
+  "mod": "M2 - Pontuação: Como pontuar cada parte do corpo",
+  "t": "Ep. 01 - Alinhamentos Sobre Pontuação",
+  "d": ""
+ },
+ {
+  "n": 96,
+  "curso": "E2",
+  "id": "3058",
+  "mod": "M2 - Pontuação: Como pontuar cada parte do corpo",
+  "t": "Ep. 02 - Desenvolvendo a Capacidade de Justificar sua Pontuação",
+  "d": ""
+ },
+ {
+  "n": 97,
+  "curso": "E2",
+  "id": "3059",
+  "mod": "M2 - Pontuação: Como pontuar cada parte do corpo",
+  "t": "Ep. 03 - Como Flexibilizar a Sua Pontuação",
+  "d": ""
+ },
+ {
+  "n": 98,
+  "curso": "E2",
+  "id": "3060",
+  "mod": "M2 - Pontuação: Como pontuar cada parte do corpo",
+  "t": "Ep. 04 - Formato, Sensação e Expressão dos Traços",
+  "d": ""
+ },
+ {
+  "n": 99,
+  "curso": "E2",
+  "id": "2831",
+  "mod": "M2 - Pontuação: Como pontuar cada parte do corpo",
+  "t": "Ep. 05 - Aprofundamento - Combinação dos Traços na Cabeça",
+  "d": ""
+ },
+ {
+  "n": 100,
+  "curso": "E2",
+  "id": "2832",
+  "mod": "M2 - Pontuação: Como pontuar cada parte do corpo",
+  "t": "Ep. 06 - Aprofundamento - Combinação dos Traços nos Olhos",
+  "d": ""
+ },
+ {
+  "n": 101,
+  "curso": "E2",
+  "id": "2833",
+  "mod": "M2 - Pontuação: Como pontuar cada parte do corpo",
+  "t": "Ep. 07 - Aprofundamento - Combinação dos Traços na Boca",
+  "d": ""
+ },
+ {
+  "n": 102,
+  "curso": "E2",
+  "id": "2834",
+  "mod": "M2 - Pontuação: Como pontuar cada parte do corpo",
+  "t": "Ep. 08 - Aprofundamento - Combinação dos Traços no Tronco",
+  "d": ""
+ },
+ {
+  "n": 103,
+  "curso": "E2",
+  "id": "2835",
+  "mod": "M2 - Pontuação: Como pontuar cada parte do corpo",
+  "t": "Ep. 09 - Aprofundamento - Combinação dos Traços no Quadril",
+  "d": ""
+ },
+ {
+  "n": 104,
+  "curso": "E2",
+  "id": "2836",
+  "mod": "M2 - Pontuação: Como pontuar cada parte do corpo",
+  "t": "Ep. 10 - Aprofundamento - Combinação dos Traços nas Pernas",
+  "d": ""
+ },
+ {
+  "n": 105,
+  "curso": "E2",
+  "id": "2139",
+  "mod": "M3 - Devolutiva: Como ler o manual do ser humano",
+  "t": "Ep. 01 - O Que é Uma Devolutiva e Qual a Importância Disso em Uma Análise Corporal?",
+  "d": ""
+ },
+ {
+  "n": 106,
+  "curso": "E2",
+  "id": "2140",
+  "mod": "M3 - Devolutiva: Como ler o manual do ser humano",
+  "t": "Ep. 02 - A Estrutura da Devolutiva 5 Estrelas do Analista Protagonista",
+  "d": ""
+ },
+ {
+  "n": 107,
+  "curso": "E2",
+  "id": "2141",
+  "mod": "M3 - Devolutiva: Como ler o manual do ser humano",
+  "t": "Ep. 03 - A Combinação dos Pilares Pensar, Sentir e Agir",
+  "d": ""
+ },
+ {
+  "n": 108,
+  "curso": "E2",
+  "id": "2142",
+  "mod": "M3 - Devolutiva: Como ler o manual do ser humano",
+  "t": "Ep. 04 - As Semelhanças entre os Traços e como Explorá-los",
+  "d": ""
+ },
+ {
+  "n": 109,
+  "curso": "E2",
+  "id": "2143",
+  "mod": "M3 - Devolutiva: Como ler o manual do ser humano",
+  "t": "Ep. 05 - Os Conflitos entre os Traços e como Superá-los",
+  "d": ""
+ },
+ {
+  "n": 110,
+  "curso": "E2",
+  "id": "2144",
+  "mod": "M3 - Devolutiva: Como ler o manual do ser humano",
+  "t": "Ep. 06 - Polaridades dos Traços",
+  "d": ""
+ },
+ {
+  "n": 111,
+  "curso": "E2",
+  "id": "2145",
+  "mod": "M3 - Devolutiva: Como ler o manual do ser humano",
+  "t": "Ep. 07 -Traço na Dor e Traço no Recurso",
+  "d": ""
+ },
+ {
+  "n": 112,
+  "curso": "E2",
+  "id": "2146",
+  "mod": "M3 - Devolutiva: Como ler o manual do ser humano",
+  "t": "Ep. 08 - Finalização de uma Devolutiva",
+  "d": ""
+ },
+ {
+  "n": 113,
+  "curso": "E2",
+  "id": "2147",
+  "mod": "M3 - Devolutiva: Como ler o manual do ser humano",
+  "t": "Ep. 09 - Dez Pontos Importantes Sobre a Dor",
+  "d": ""
+ },
+ {
+  "n": 114,
+  "curso": "E2",
+  "id": "2148",
+  "mod": "M3 - Devolutiva: Como ler o manual do ser humano",
+  "t": "Ep. 10 - Aplicando Engenharia Reversa",
+  "d": ""
+ },
+ {
+  "n": 115,
+  "curso": "E2",
+  "id": "2151",
+  "mod": "M4 - Devolutiva: Ambição e Dependência Emocional dos Traços",
+  "t": "Ep. 01 - Ambição e Dependência Emocional na Combinação dos Traços",
+  "d": ""
+ },
+ {
+  "n": 116,
+  "curso": "E2",
+  "id": "2169",
+  "mod": "M4 - Devolutiva: Ambição e Dependência Emocional dos Traços",
+  "t": "Ep. 02 - Como Identificar Ambição Castrada ou Anestesiada",
+  "d": ""
+ },
+ {
+  "n": 117,
+  "curso": "E2",
+  "id": "2152",
+  "mod": "M4 - Devolutiva: Ambição e Dependência Emocional dos Traços",
+  "t": "Ep. 03 - Direcionamento para Ambição Provocada, Castrada ou Anestesiada",
+  "d": ""
+ },
+ {
+  "n": 118,
+  "curso": "E2",
+  "id": "2153",
+  "mod": "M4 - Devolutiva: Ambição e Dependência Emocional dos Traços",
+  "t": "Ep. 04 - Como Identificar Dependência Emocional Ativa ou Neutralizada",
+  "d": ""
+ },
+ {
+  "n": 119,
+  "curso": "E2",
+  "id": "2155",
+  "mod": "M4 - Devolutiva: Ambição e Dependência Emocional dos Traços",
+  "t": "Ep. 05 - Direcionamento para Dependência Emocional Ativa ou Neutralizada",
+  "d": ""
+ },
+ {
+  "n": 120,
+  "curso": "E2",
+  "id": "2157",
+  "mod": "M5 - Devolutiva: Lateralidade",
+  "t": "Ep. 01 - Identificação de Lateralidade",
+  "d": ""
+ },
+ {
+  "n": 121,
+  "curso": "E2",
+  "id": "2156",
+  "mod": "M5 - Devolutiva: Lateralidade",
+  "t": "Ep. 02 - Lateralidade: lado esquerdo e direito",
+  "d": ""
+ },
+ {
+  "n": 122,
+  "curso": "E2",
+  "id": "2158",
+  "mod": "M5 - Devolutiva: Lateralidade",
+  "t": "Ep. 03 - Cuidados sobre uso de Lateralidade nas Devolutivas",
+  "d": ""
+ },
+ {
+  "n": 123,
+  "curso": "E2",
+  "id": "2159",
+  "mod": "M6 - Devolutiva: Como sugerir ações para o seu cliente",
+  "t": "Ep. 01 - Entender a Necessidade Atual do Cliente",
+  "d": ""
+ },
+ {
+  "n": 124,
+  "curso": "E2",
+  "id": "2161",
+  "mod": "M6 - Devolutiva: Como sugerir ações para o seu cliente",
+  "t": "Ep. 02 - Mapear os traços que estão na Dor",
+  "d": ""
+ },
+ {
+  "n": 125,
+  "curso": "E2",
+  "id": "2160",
+  "mod": "M6 - Devolutiva: Como sugerir ações para o seu cliente",
+  "t": "Ep. 03 - Ações para Preservar e Proteger, Poupar e Recompensar",
+  "d": ""
+ },
+ {
+  "n": 126,
+  "curso": "E2",
+  "id": "2162",
+  "mod": "M6 - Devolutiva: Como sugerir ações para o seu cliente",
+  "t": "Ep. 04 - A influência do Ambiente na Manutenção e Cuidado dos Traços",
+  "d": ""
+ },
+ {
+  "n": 127,
+  "curso": "E2",
+  "id": "2165",
+  "mod": "M7 - Devolutiva: Como lidar com objeções durante os atendimentos",
+  "t": "Ep. 01 - Devolutiva: Como lidar com objeções durante os atendimentos",
+  "d": ""
+ },
+ {
+  "n": 128,
+  "curso": "E2",
+  "id": "2164",
+  "mod": "M8 - Devolutiva: Dicas para conduzir de acordo com os traços do cliente",
+  "t": "Ep. 01 - Devolutiva para clientes Racionais (Esquizoide / Psicopata / Rígido)",
+  "d": ""
+ },
+ {
+  "n": 129,
+  "curso": "E2",
+  "id": "2166",
+  "mod": "M8 - Devolutiva: Dicas para conduzir de acordo com os traços do cliente",
+  "t": "Ep. 02 - Devolutiva para clientes Emotivos (Oral / Masoquista)",
+  "d": ""
+ },
+ {
+  "n": 130,
+  "curso": "E2",
+  "id": "2167",
+  "mod": "M8 - Devolutiva: Dicas para conduzir de acordo com os traços do cliente",
+  "t": "Ep. 03 - Devolutiva para clientes Psicopatas e Rígidos na Dor",
+  "d": ""
+ },
+ {
+  "n": 131,
+  "curso": "E2",
+  "id": "2168",
+  "mod": "M8 - Devolutiva: Dicas para conduzir de acordo com os traços do cliente",
+  "t": "Ep. 04 - Devolutiva para Gráficos Distribuídos",
+  "d": ""
+ },
+ {
+  "n": 132,
+  "curso": "E3",
+  "id": "2852",
+  "mod": "E3 - ATENDIMENTO E POSTURA PROFISSIONAL",
+  "t": "MATERIAL DE APOIO COMPLEMENTAR - EIXO 3",
+  "d": ""
+ },
+ {
+  "n": 133,
+  "curso": "E3",
+  "id": "2222",
+  "mod": "M1 - Guia do Analista Protagonista",
+  "t": "Ep. 01 - A Postura e a Conduta de um Analista Protagonista Durante o Atendimento",
+  "d": "39:54"
+ },
+ {
+  "n": 134,
+  "curso": "E3",
+  "id": "2223",
+  "mod": "M1 - Guia do Analista Protagonista",
+  "t": "Ep. 02 - Boas Práticas e Estrutura Básica para Atender Online",
+  "d": "11:38"
+ },
+ {
+  "n": 135,
+  "curso": "E3",
+  "id": "2225",
+  "mod": "M2 - Protocolo de Atendimento",
+  "t": "Ep. 01 - Protocolo e Estrutura de Atendimento Padrão",
+  "d": "6:14"
+ },
+ {
+  "n": 136,
+  "curso": "E3",
+  "id": "2224",
+  "mod": "M2 - Protocolo de Atendimento",
+  "t": "Ep. 02 - Passo 1: Criação de Rapport e Conexão",
+  "d": ""
+ },
+ {
+  "n": 137,
+  "curso": "E3",
+  "id": "2227",
+  "mod": "M2 - Protocolo de Atendimento",
+  "t": "Ep. 03 - Passo 2: Alinhamentos Iniciais",
+  "d": ""
+ },
+ {
+  "n": 138,
+  "curso": "E3",
+  "id": "2226",
+  "mod": "M2 - Protocolo de Atendimento",
+  "t": "Ep. 04 - Passo 3: Anamnese do Cliente",
+  "d": ""
+ },
+ {
+  "n": 139,
+  "curso": "E3",
+  "id": "2228",
+  "mod": "M2 - Protocolo de Atendimento",
+  "t": "Ep. 05 - Passo 4: Sequência de Pontuação",
+  "d": ""
+ },
+ {
+  "n": 140,
+  "curso": "E3",
+  "id": "2229",
+  "mod": "M2 - Protocolo de Atendimento",
+  "t": "Ep. 06 - Passo 5: Sequência de Devolutiva",
+  "d": ""
+ },
+ {
+  "n": 141,
+  "curso": "E3",
+  "id": "2230",
+  "mod": "M2 - Protocolo de Atendimento",
+  "t": "Ep. 07 - Passo 6: Finalização de um Atendimento",
+  "d": ""
+ },
+ {
+  "n": 142,
+  "curso": "E3",
+  "id": "2231",
+  "mod": "M3 - Protocolos de Atendimentos Específicos",
+  "t": "Ep. 01 - Protocolo de Análise de PCD, pessoas com TEA, TDAH e outros transtornos",
+  "d": ""
+ },
+ {
+  "n": 143,
+  "curso": "E3",
+  "id": "2232",
+  "mod": "M3 - Protocolos de Atendimentos Específicos",
+  "t": "Ep. 02 - Protocolo de Análise de Crianças e Adolescentes",
+  "d": ""
+ },
+ {
+  "n": 144,
+  "curso": "E3",
+  "id": "2233",
+  "mod": "M4 - A arte de investigar",
+  "t": "Ep. 01 - Perguntar em vez de Presumir",
+  "d": ""
+ },
+ {
+  "n": 145,
+  "curso": "E3",
+  "id": "2234",
+  "mod": "M4 - A arte de investigar",
+  "t": "Ep. 02 - Entenda o que o seu cliente está buscando",
+  "d": ""
+ },
+ {
+  "n": 146,
+  "curso": "E3",
+  "id": "2235",
+  "mod": "M4 - A arte de investigar",
+  "t": "Ep. 03 - O que vale a pena ser investigado?",
+  "d": ""
+ },
+ {
+  "n": 147,
+  "curso": "E3",
+  "id": "2236",
+  "mod": "M4 - A arte de investigar",
+  "t": "Ep. 04 - Use as falas do seu cliente como argumento e embasamento",
+  "d": ""
+ },
+ {
+  "n": 148,
+  "curso": "E3",
+  "id": "2237",
+  "mod": "M5 - Ética",
+  "t": "Ep. 01 - Ética no atendimento de pessoas",
+  "d": ""
+ },
+ {
+  "n": 149,
+  "curso": "E3",
+  "id": "2238",
+  "mod": "M5 - Ética",
+  "t": "Ep. 02 - Entendendo o Código de Ética do Analista Corporal",
+  "d": ""
+ },
+ {
+  "n": 150,
+  "curso": "E3",
+  "id": "2239",
+  "mod": "M5 - Ética",
+  "t": "Ep. 03 - Cuidado ao Abrir Feridas que Não puder Fechar",
+  "d": ""
+ },
+ {
+  "n": 151,
+  "curso": "E3",
+  "id": "2240",
+  "mod": "M5 - Ética",
+  "t": "Ep. 04 - Colocando Limite nas Promessas",
+  "d": ""
+ },
+ {
+  "n": 152,
+  "curso": "E3",
+  "id": "2241",
+  "mod": "M5 - Ética",
+  "t": "Ep. 05 - Alinhamentos e Acordos para os seus Atendimentos",
+  "d": ""
+ },
+ {
+  "n": 153,
+  "curso": "E3",
+  "id": "2242",
+  "mod": "M5 - Ética",
+  "t": "Ep. 06 - Cuidados ao Atender Parentes, Amigos, Colegas e Conhecidos",
+  "d": ""
+ },
+ {
+  "n": 154,
+  "curso": "E3",
+  "id": "2243",
+  "mod": "M6 - Posicionamento de Imagem",
+  "t": "Ep. 01 - Como Vencer a Insegurança na Hora de Atender",
+  "d": ""
+ },
+ {
+  "n": 155,
+  "curso": "E3",
+  "id": "2244",
+  "mod": "M6 - Posicionamento de Imagem",
+  "t": "Ep. 02 - Cuidados para a Construção da Sua Imagem",
+  "d": ""
+ },
+ {
+  "n": 156,
+  "curso": "E3",
+  "id": "2245",
+  "mod": "M6 - Posicionamento de Imagem",
+  "t": "Ep. 03 - Lí­ngua Portuguesa e Oratória",
+  "d": ""
+ },
+ {
+  "n": 157,
+  "curso": "E3",
+  "id": "2246",
+  "mod": "M6 - Posicionamento de Imagem",
+  "t": "Ep. 04 - Comunicação não-verbal",
+  "d": ""
+ },
+ {
+  "n": 158,
+  "curso": "E4",
+  "id": "2275",
+  "mod": "M1 - Estágio: suas primeiras análises",
+  "t": "Ep. 01 - Como vai funcionar o Estágio",
+  "d": "12:45"
+ },
+ {
+  "n": 159,
+  "curso": "E4",
+  "id": "2276",
+  "mod": "M2 - Estágio: Análises Comentadas",
+  "t": "Ep. 01 - Análise Comentada 01 - Yasmin",
+  "d": "2:05:42"
+ },
+ {
+  "n": 160,
+  "curso": "E4",
+  "id": "2277",
+  "mod": "M2 - Estágio: Análises Comentadas",
+  "t": "Ep. 02 - Análise Comentada 02 - Carla Fernanda",
+  "d": "2:08:12"
+ },
+ {
+  "n": 161,
+  "curso": "E4",
+  "id": "2279",
+  "mod": "M2 - Estágio: Análises Comentadas",
+  "t": "Ep. 03 - Análise Comentada 03 - Gercilanio",
+  "d": "2:02:16"
+ },
+ {
+  "n": 162,
+  "curso": "E4",
+  "id": "2280",
+  "mod": "M2 - Estágio: Análises Comentadas",
+  "t": "Ep. 04 - Análise Comentada 04 - Ellen",
+  "d": "1:54:30"
+ },
+ {
+  "n": 163,
+  "curso": "E4",
+  "id": "2282",
+  "mod": "M2 - Estágio: Análises Comentadas",
+  "t": "Ep. 05 - Análise Comentada 05 - Jhonny",
+  "d": ""
+ },
+ {
+  "n": 164,
+  "curso": "E4",
+  "id": "2342",
+  "mod": "M3 - Exercícios do Estágio: Complete o Gráfico",
+  "t": "Apresentação e Instruções - Exercícios Complete o Gráfico",
+  "d": ""
+ },
+ {
+  "n": 165,
+  "curso": "E4",
+  "id": "2332",
+  "mod": "M3 - Exercícios do Estágio: Complete o Gráfico",
+  "t": "Complete o Gráfico 01 - Pietro",
+  "d": ""
+ },
+ {
+  "n": 166,
+  "curso": "E4",
+  "id": "2333",
+  "mod": "M3 - Exercícios do Estágio: Complete o Gráfico",
+  "t": "Complete o Gráfico 02 - Thales",
+  "d": ""
+ },
+ {
+  "n": 167,
+  "curso": "E4",
+  "id": "2334",
+  "mod": "M3 - Exercícios do Estágio: Complete o Gráfico",
+  "t": "Complete o Gráfico 03 - Maísa",
+  "d": ""
+ },
+ {
+  "n": 168,
+  "curso": "E4",
+  "id": "2335",
+  "mod": "M3 - Exercícios do Estágio: Complete o Gráfico",
+  "t": "Complete o Gráfico 04 - Mathews",
+  "d": ""
+ },
+ {
+  "n": 169,
+  "curso": "E4",
+  "id": "2336",
+  "mod": "M3 - Exercícios do Estágio: Complete o Gráfico",
+  "t": "Complete o Gráfico 05 - Pedro",
+  "d": ""
+ },
+ {
+  "n": 170,
+  "curso": "E4",
+  "id": "2337",
+  "mod": "M3 - Exercícios do Estágio: Complete o Gráfico",
+  "t": "Complete o Gráfico 06 - Ana Carolina",
+  "d": ""
+ },
+ {
+  "n": 171,
+  "curso": "E4",
+  "id": "2330",
+  "mod": "M3 - Exercícios do Estágio: Complete o Gráfico",
+  "t": "Resposta - Complete o Gráfico 01 - Pietro",
+  "d": ""
+ },
+ {
+  "n": 172,
+  "curso": "E4",
+  "id": "2331",
+  "mod": "M3 - Exercícios do Estágio: Complete o Gráfico",
+  "t": "Resposta - Complete o Gráfico 02 - Thales",
+  "d": ""
+ },
+ {
+  "n": 173,
+  "curso": "E4",
+  "id": "2338",
+  "mod": "M3 - Exercícios do Estágio: Complete o Gráfico",
+  "t": "Resposta - Complete o Gráfico 03 - Maísa",
+  "d": ""
+ },
+ {
+  "n": 174,
+  "curso": "E4",
+  "id": "2339",
+  "mod": "M3 - Exercícios do Estágio: Complete o Gráfico",
+  "t": "Resposta - Complete o Gráfico 04 - Mathews",
+  "d": ""
+ },
+ {
+  "n": 175,
+  "curso": "E4",
+  "id": "2340",
+  "mod": "M3 - Exercícios do Estágio: Complete o Gráfico",
+  "t": "Resposta - Complete o Gráfico 05 - Pedro",
+  "d": ""
+ },
+ {
+  "n": 176,
+  "curso": "E4",
+  "id": "2341",
+  "mod": "M3 - Exercícios do Estágio: Complete o Gráfico",
+  "t": "Resposta - Complete o Gráfico 06 - Ana Carolina",
+  "d": ""
+ },
+ {
+  "n": 177,
+  "curso": "E4",
+  "id": "2354",
+  "mod": "M4 - Exercícios do Estágio: Ligue o Gráfico à Imagem",
+  "t": "Apresentação e Instruções - Exercícios Ligue o Gráfico à Imagem",
+  "d": ""
+ },
+ {
+  "n": 178,
+  "curso": "E4",
+  "id": "2356",
+  "mod": "M4 - Exercícios do Estágio: Ligue o Gráfico à Imagem",
+  "t": "Exercício - Ligue o Gráfico à Imagem - Cabeça",
+  "d": ""
+ },
+ {
+  "n": 179,
+  "curso": "E4",
+  "id": "2357",
+  "mod": "M4 - Exercícios do Estágio: Ligue o Gráfico à Imagem",
+  "t": "Exercício - Ligue o Gráfico à Imagem - Olhos",
+  "d": ""
+ },
+ {
+  "n": 180,
+  "curso": "E4",
+  "id": "2358",
+  "mod": "M4 - Exercícios do Estágio: Ligue o Gráfico à Imagem",
+  "t": "Exercício - Ligue o Gráfico à Imagem - Boca",
+  "d": ""
+ },
+ {
+  "n": 181,
+  "curso": "E4",
+  "id": "2359",
+  "mod": "M4 - Exercícios do Estágio: Ligue o Gráfico à Imagem",
+  "t": "Exercício - Ligue o Gráfico à Imagem - Tronco",
+  "d": ""
+ },
+ {
+  "n": 182,
+  "curso": "E4",
+  "id": "2360",
+  "mod": "M4 - Exercícios do Estágio: Ligue o Gráfico à Imagem",
+  "t": "Exercício - Ligue o Gráfico à Imagem - Quadril",
+  "d": ""
+ },
+ {
+  "n": 183,
+  "curso": "E4",
+  "id": "2361",
+  "mod": "M4 - Exercícios do Estágio: Ligue o Gráfico à Imagem",
+  "t": "Exercício - Ligue o Gráfico à Imagem - Pernas",
+  "d": ""
+ },
+ {
+  "n": 184,
+  "curso": "E4",
+  "id": "2367",
+  "mod": "M4 - Exercícios do Estágio: Ligue o Gráfico à Imagem",
+  "t": "Resposta - Ligue o Gráfico à Imagem - Cabeça",
+  "d": ""
+ },
+ {
+  "n": 185,
+  "curso": "E4",
+  "id": "2366",
+  "mod": "M4 - Exercícios do Estágio: Ligue o Gráfico à Imagem",
+  "t": "Resposta - Ligue o Gráfico à Imagem - Olhos",
+  "d": ""
+ },
+ {
+  "n": 186,
+  "curso": "E4",
+  "id": "2365",
+  "mod": "M4 - Exercícios do Estágio: Ligue o Gráfico à Imagem",
+  "t": "Resposta - Ligue o Gráfico à Imagem - Boca",
+  "d": ""
+ },
+ {
+  "n": 187,
+  "curso": "E4",
+  "id": "2364",
+  "mod": "M4 - Exercícios do Estágio: Ligue o Gráfico à Imagem",
+  "t": "Resposta - Ligue o Gráfico à Imagem - Tronco",
+  "d": ""
+ },
+ {
+  "n": 188,
+  "curso": "E4",
+  "id": "2363",
+  "mod": "M4 - Exercícios do Estágio: Ligue o Gráfico à Imagem",
+  "t": "Resposta - Ligue o Gráfico à Imagem - Quadril",
+  "d": ""
+ },
+ {
+  "n": 189,
+  "curso": "E4",
+  "id": "2362",
+  "mod": "M4 - Exercícios do Estágio: Ligue o Gráfico à Imagem",
+  "t": "Resposta - Ligue o Gráfico à Imagem - Pernas",
+  "d": ""
+ },
+ {
+  "n": 190,
+  "curso": "E4",
+  "id": "2818",
+  "mod": "M5 - Como essa pessoa funciona?",
+  "t": "Apresentação",
+  "d": ""
+ },
+ {
+  "n": 191,
+  "curso": "E4",
+  "id": "2825",
+  "mod": "M5 - Como essa pessoa funciona?",
+  "t": "Exercício de Devolutiva 01",
+  "d": ""
+ },
+ {
+  "n": 192,
+  "curso": "E4",
+  "id": "2826",
+  "mod": "M5 - Como essa pessoa funciona?",
+  "t": "Exercício de Devolutiva 02",
+  "d": ""
+ },
+ {
+  "n": 193,
+  "curso": "E4",
+  "id": "2827",
+  "mod": "M5 - Como essa pessoa funciona?",
+  "t": "Exercício de Devolutiva 03",
+  "d": ""
+ },
+ {
+  "n": 194,
+  "curso": "E4",
+  "id": "2828",
+  "mod": "M5 - Como essa pessoa funciona?",
+  "t": "Exercício de Devolutiva 04",
+  "d": ""
+ },
+ {
+  "n": 195,
+  "curso": "E4",
+  "id": "2829",
+  "mod": "M5 - Como essa pessoa funciona?",
+  "t": "Exercício de Devolutiva 05",
+  "d": ""
+ },
+ {
+  "n": 196,
+  "curso": "E4",
+  "id": "2830",
+  "mod": "M5 - Como essa pessoa funciona?",
+  "t": "Exercício de Devolutiva 06",
+  "d": ""
+ },
+ {
+  "n": 197,
+  "curso": "E4",
+  "id": "2819",
+  "mod": "M5 - Como essa pessoa funciona?",
+  "t": "Resposta - Exercício de Devolutiva 01",
+  "d": ""
+ },
+ {
+  "n": 198,
+  "curso": "E4",
+  "id": "2820",
+  "mod": "M5 - Como essa pessoa funciona?",
+  "t": "Resposta - Exercício de Devolutiva 02",
+  "d": ""
+ },
+ {
+  "n": 199,
+  "curso": "E4",
+  "id": "2821",
+  "mod": "M5 - Como essa pessoa funciona?",
+  "t": "Resposta - Exercício de Devolutiva 03",
+  "d": ""
+ },
+ {
+  "n": 200,
+  "curso": "E4",
+  "id": "2822",
+  "mod": "M5 - Como essa pessoa funciona?",
+  "t": "Resposta - Exercício de Devolutiva 04",
+  "d": ""
+ },
+ {
+  "n": 201,
+  "curso": "E4",
+  "id": "2823",
+  "mod": "M5 - Como essa pessoa funciona?",
+  "t": "Resposta - Exercício de Devolutiva 05",
+  "d": ""
+ },
+ {
+  "n": 202,
+  "curso": "E4",
+  "id": "2824",
+  "mod": "M5 - Como essa pessoa funciona?",
+  "t": "Resposta - Exercício de Devolutiva 06",
+  "d": ""
+ },
+ {
+  "n": 203,
+  "curso": "E5",
+  "id": "2288",
+  "mod": "M1 - Simulados",
+  "t": "Ep. 01 - Apresentação dos Simulados",
+  "d": "2:31"
+ },
+ {
+  "n": 204,
+  "curso": "E5",
+  "id": "2802",
+  "mod": "M1 - Simulados",
+  "t": "Ep. 02 - Tutorial de Como Acessar os Simulados e a Prova de Certificação",
+  "d": "14:10"
+ },
+ {
+  "n": 205,
+  "curso": "E5",
+  "id": "2328",
+  "mod": "M1 - Simulados",
+  "t": "ACESSO AO SIMULADO",
+  "d": ""
+ },
+ {
+  "n": 206,
+  "curso": "E5",
+  "id": "2287",
+  "mod": "M2 - Intensivão da Certificação",
+  "t": "Ep. 01 - Apresentação do Intensivão da Certificação",
+  "d": "4:41"
+ },
+ {
+  "n": 207,
+  "curso": "E5",
+  "id": "2284",
+  "mod": "M3 - Processo de Certificação",
+  "t": "Ep. 01 - Apresentação da Prova",
+  "d": ""
+ },
+ {
+  "n": 208,
+  "curso": "E5",
+  "id": "2285",
+  "mod": "M3 - Processo de Certificação",
+  "t": "Ep. 02 - Dicas práticas para fazer a prova",
+  "d": ""
+ },
+ {
+  "n": 209,
+  "curso": "E5",
+  "id": "2286",
+  "mod": "M3 - Processo de Certificação",
+  "t": "Ep. 03 - Dicas para fazer a prova de acordo com os seus traços",
+  "d": ""
+ },
+ {
+  "n": 210,
+  "curso": "E5",
+  "id": "2348",
+  "mod": "M3 - Processo de Certificação",
+  "t": "ACESSO À PROVA DE CERTIFICAÇÃO",
+  "d": ""
+ },
+ {
+  "n": 211,
+  "curso": "E5",
+  "id": "2349",
+  "mod": "M3 - Processo de Certificação",
+  "t": "PERGUNTAS FREQUENTES - PROCESSO DE CERTIFICAÇÃO",
+  "d": ""
+ },
+ {
+  "n": 212,
+  "curso": "E6",
+  "id": "2292",
+  "mod": "M1 - O arsenal do Analista Protagonista",
+  "t": "Ep. 01 - O que existe além da Análise Individual?",
+  "d": "15:56"
+ },
+ {
+  "n": 213,
+  "curso": "E6",
+  "id": "2293",
+  "mod": "M1 - O arsenal do Analista Protagonista",
+  "t": "Ep. 02 - Criação de Soluções Personalizadas",
+  "d": "15:52"
+ },
+ {
+  "n": 214,
+  "curso": "E6",
+  "id": "2294",
+  "mod": "M2 - Modelos de Atendimento em 3 Etapas",
+  "t": "Ep. 01 - A Estrutura do Atendimento em 3 etapas",
+  "d": "15:20"
+ },
+ {
+  "n": 215,
+  "curso": "E6",
+  "id": "2295",
+  "mod": "M2 - Modelos de Atendimento em 3 Etapas",
+  "t": "Ep. 02 - Etapa 1: Anamnese e Pontuação",
+  "d": ""
+ },
+ {
+  "n": 216,
+  "curso": "E6",
+  "id": "2296",
+  "mod": "M2 - Modelos de Atendimento em 3 Etapas",
+  "t": "Ep. 03 - Etapa 2: Devolutiva",
+  "d": ""
+ },
+ {
+  "n": 217,
+  "curso": "E6",
+  "id": "2297",
+  "mod": "M2 - Modelos de Atendimento em 3 Etapas",
+  "t": "Ep. 04 - Etapa 3: Plano de Ação",
+  "d": ""
+ },
+ {
+  "n": 218,
+  "curso": "E7",
+  "id": "2298",
+  "mod": "M1 - Análises e Devolutivas Combinadas",
+  "t": "Ep. 01 - Dicas e Boas Práticas para Analisar 2 ou mais gráficos",
+  "d": "21:25"
+ },
+ {
+  "n": 219,
+  "curso": "E7",
+  "id": "2299",
+  "mod": "M1 - Análises e Devolutivas Combinadas",
+  "t": "Ep. 02 - Como Identificar e Criar boas Correlações",
+  "d": "26:34"
+ },
+ {
+  "n": 220,
+  "curso": "E7",
+  "id": "2300",
+  "mod": "M2 - A Chave-Mestra",
+  "t": "Ep. 01 - A Ferramenta Chave Mestra",
+  "d": "13:51"
+ },
+ {
+  "n": 221,
+  "curso": "E7",
+  "id": "2301",
+  "mod": "M2 - A Chave-Mestra",
+  "t": "Ep. 02 - Como Controlar Seus Traços de Caracteres de Forma Saudável",
+  "d": "22:12"
+ },
+ {
+  "n": 222,
+  "curso": "E7",
+  "id": "2302",
+  "mod": "M2 - A Chave-Mestra",
+  "t": "Ep. 03 - O Protocolo de Atendimento da Chave-Mestra",
+  "d": ""
+ },
+ {
+  "n": 223,
+  "curso": "E7",
+  "id": "2303",
+  "mod": "M2 - A Chave-Mestra",
+  "t": "Ep. 04 - Como preencher a ferramenta",
+  "d": ""
+ },
+ {
+  "n": 224,
+  "curso": "E7",
+  "id": "2304",
+  "mod": "M2 - A Chave-Mestra",
+  "t": "Ep. 05 - O Fato em Questão e o Impacto da Dor Circunstancial",
+  "d": ""
+ },
+ {
+  "n": 225,
+  "curso": "E7",
+  "id": "2305",
+  "mod": "M2 - A Chave-Mestra",
+  "t": "Ep. 06 - Mapeando Dor e Recurso",
+  "d": ""
+ },
+ {
+  "n": 226,
+  "curso": "E7",
+  "id": "2306",
+  "mod": "M2 - A Chave-Mestra",
+  "t": "Ep. 07 - Ações de Cuidados e Proteção",
+  "d": ""
+ },
+ {
+  "n": 227,
+  "curso": "E7",
+  "id": "2307",
+  "mod": "M2 - A Chave-Mestra",
+  "t": "Ep. 08 - Definindo os Próximos Passos",
+  "d": ""
+ },
+ {
+  "n": 228,
+  "curso": "E8",
+  "id": "2315",
+  "mod": "M1 - Aplicações Direcionadas",
+  "t": "Ep. 01 - Introdução às Análises Direcionadas",
+  "d": "6:59"
+ },
+ {
+  "n": 229,
+  "curso": "E8",
+  "id": "2316",
+  "mod": "M2 - Análise Corporal para Empresas",
+  "t": "Ep. 01 - Análise Corporal aplicada ao corporativo",
+  "d": "17:02"
+ },
+ {
+  "n": 230,
+  "curso": "E8",
+  "id": "2317",
+  "mod": "M2 - Análise Corporal para Empresas",
+  "t": "Ep. 02 - O Uso da Análise Corporal para Gestão de Equipes",
+  "d": "18:03"
+ },
+ {
+  "n": 231,
+  "curso": "E8",
+  "id": "2318",
+  "mod": "M3 - Análise Corporal para a Saúde",
+  "t": "Ep. 01 - Análise Corporal aplicada à Saúde",
+  "d": "6:39"
+ },
+ {
+  "n": 232,
+  "curso": "E8",
+  "id": "2319",
+  "mod": "M3 - Análise Corporal para a Saúde",
+  "t": "Ep. 02 - Análise Corporal para Emagrecimento",
+  "d": "25:48"
+ },
+ {
+  "n": 233,
+  "curso": "E8",
+  "id": "2320",
+  "mod": "M3 - Análise Corporal para a Saúde",
+  "t": "Ep. 03 - Análise Corporal para Condicionamento Físico",
+  "d": "19:29"
+ },
+ {
+  "n": 234,
+  "curso": "E8",
+  "id": "2322",
+  "mod": "M4 - Análise Corporal para a Educação",
+  "t": "Ep. 02 - Análise Corporal para Orientação Vocacional",
+  "d": "14:11"
+ },
+ {
+  "n": 235,
+  "curso": "E8",
+  "id": "2323",
+  "mod": "M4 - Análise Corporal para a Educação",
+  "t": "Ep. 01 - Análise Corporal aplicada à Educação",
+  "d": "12:09"
+ },
+ {
+  "n": 236,
+  "curso": "E8",
+  "id": "2324",
+  "mod": "M5 - Análise Corporal para Relacionamentos e Família",
+  "t": "Ep. 01 - Análise Corporal aplicada a Relacionamentos e Família",
+  "d": "11:13"
+ },
+ {
+  "n": 237,
+  "curso": "E8",
+  "id": "2325",
+  "mod": "M5 - Análise Corporal para Relacionamentos e Família",
+  "t": "Ep. 02 - Análise Combinada para Casais",
+  "d": "15:59"
+ },
+ {
+  "n": 238,
+  "curso": "E8",
+  "id": "2326",
+  "mod": "M5 - Análise Corporal para Relacionamentos e Família",
+  "t": "Ep. 03 - Análise Combinada para Pais e Filhos",
+  "d": "16:39"
+ },
+ {
+  "n": 239,
+  "curso": "PAR",
+  "id": "2411",
+  "mod": "Módulo 01 - Estou Certificado, e Agora?",
+  "t": "Ep. 01 - Análise Corporal como ferramenta, profissão e negócio",
+  "d": "34:24"
+ },
+ {
+  "n": 240,
+  "curso": "PAR",
+  "id": "2412",
+  "mod": "Módulo 01 - Estou Certificado, e Agora?",
+  "t": "Ep. 02 - A jornada profissional do Analista Protagonista",
+  "d": "19:09"
+ },
+ {
+  "n": 241,
+  "curso": "PAR",
+  "id": "2415",
+  "mod": "Módulo 01 - Estou Certificado, e Agora?",
+  "t": "Ep. 03 - O básico para começar sua carreira de Analista com o \"pé direito\"",
+  "d": "19:29"
+ },
+ {
+  "n": 242,
+  "curso": "PAR",
+  "id": "2413",
+  "mod": "Módulo 01 - Estou Certificado, e Agora?",
+  "t": "Ep. 04 - Como Regulamentar seu negócio",
+  "d": "19:35"
+ },
+ {
+  "n": 243,
+  "curso": "PAR",
+  "id": "2484",
+  "mod": "Módulo 01 - Estou Certificado, e Agora?",
+  "t": "Ep. 05 - Como Vender para Cada Traço",
+  "d": "32:48"
+ },
+ {
+  "n": 244,
+  "curso": "PAR",
+  "id": "2391",
+  "mod": "Módulo 02 - Fundamentos de Comunicação",
+  "t": "Ep. 01 - Apresentação do Módulo",
+  "d": ""
+ },
+ {
+  "n": 245,
+  "curso": "PAR",
+  "id": "2392",
+  "mod": "Módulo 02 - Fundamentos de Comunicação",
+  "t": "Ep. 02 - Fale de um jeito que as pessoas te entendam",
+  "d": ""
+ },
+ {
+  "n": 246,
+  "curso": "PAR",
+  "id": "2393",
+  "mod": "Módulo 02 - Fundamentos de Comunicação",
+  "t": "Ep. 03 - Cuidado com o que você fala e como você fala",
+  "d": ""
+ },
+ {
+  "n": 247,
+  "curso": "PAR",
+  "id": "2394",
+  "mod": "Módulo 02 - Fundamentos de Comunicação",
+  "t": "Ep. 04 - Como atrair e encantar os clientes",
+  "d": ""
+ },
+ {
+  "n": 248,
+  "curso": "PAR",
+  "id": "2395",
+  "mod": "Módulo 02 - Fundamentos de Comunicação",
+  "t": "Ep. 05 - Fale sobre o destino e não sobre o meio de transporte",
+  "d": ""
+ },
+ {
+  "n": 249,
+  "curso": "PAR",
+  "id": "2397",
+  "mod": "Módulo 03 - Fundamentos de Marketing",
+  "t": "Ep. 01 - Apresentação do Módulo",
+  "d": ""
+ },
+ {
+  "n": 250,
+  "curso": "PAR",
+  "id": "2399",
+  "mod": "Módulo 03 - Fundamentos de Marketing",
+  "t": "Ep. 02 - Como definir quem você vai atender",
+  "d": ""
+ },
+ {
+  "n": 251,
+  "curso": "PAR",
+  "id": "2400",
+  "mod": "Módulo 03 - Fundamentos de Marketing",
+  "t": "Ep. 03 - Como prometer do jeito certo",
+  "d": ""
+ },
+ {
+  "n": 252,
+  "curso": "PAR",
+  "id": "2402",
+  "mod": "Módulo 03 - Fundamentos de Marketing",
+  "t": "Ep. 04 - Como definir um preço que você fala sem gaguejar",
+  "d": ""
+ },
+ {
+  "n": 253,
+  "curso": "PAR",
+  "id": "2442",
+  "mod": "Do Like ao Lucro: Como Vender nas Redes Sociais",
+  "t": "Trailer Oficial",
+  "d": ""
+ },
+ {
+  "n": 254,
+  "curso": "PAR",
+  "id": "2443",
+  "mod": "Do Like ao Lucro: Como Vender nas Redes Sociais",
+  "t": "Ep. 01 - Do Compromisso ao Lucro",
+  "d": ""
+ },
+ {
+  "n": 255,
+  "curso": "PAR",
+  "id": "2444",
+  "mod": "Do Like ao Lucro: Como Vender nas Redes Sociais",
+  "t": "Ep. 02 - Conectando Além do Conteúdo",
+  "d": ""
+ },
+ {
+  "n": 256,
+  "curso": "PAR",
+  "id": "2445",
+  "mod": "Do Like ao Lucro: Como Vender nas Redes Sociais",
+  "t": "Ep. 03 - Como Dominar a Rede Social",
+  "d": ""
+ },
+ {
+  "n": 257,
+  "curso": "PAR",
+  "id": "2446",
+  "mod": "Do Like ao Lucro: Como Vender nas Redes Sociais",
+  "t": "Ep. 04 - Checklist do Perfil Nota 10",
+  "d": ""
+ },
+ {
+  "n": 258,
+  "curso": "PAR",
+  "id": "2447",
+  "mod": "Do Like ao Lucro: Como Vender nas Redes Sociais",
+  "t": "Ep. 05 - Como Conhecer seu Público",
+  "d": ""
+ },
+ {
+  "n": 259,
+  "curso": "PAR",
+  "id": "2448",
+  "mod": "Do Like ao Lucro: Como Vender nas Redes Sociais",
+  "t": "Ep. 06 - Estratégias para Criar Conteúdo Impactante",
+  "d": ""
+ },
+ {
+  "n": 260,
+  "curso": "PAR",
+  "id": "2449",
+  "mod": "Do Like ao Lucro: Como Vender nas Redes Sociais",
+  "t": "Ep. 07 - Estratégias de Oferta e Negociação Eficientes nas Redes",
+  "d": ""
+ },
+ {
+  "n": 261,
+  "curso": "PAR",
+  "id": "2450",
+  "mod": "Do Like ao Lucro: Como Vender nas Redes Sociais",
+  "t": "Ep. 08 - Dominando o Formato Estático",
+  "d": ""
+ },
+ {
+  "n": 262,
+  "curso": "PAR",
+  "id": "2451",
+  "mod": "Do Like ao Lucro: Como Vender nas Redes Sociais",
+  "t": "Ep. 09 - Dominando o Formato Nativo",
+  "d": ""
+ },
+ {
+  "n": 263,
+  "curso": "PAR",
+  "id": "2452",
+  "mod": "Do Like ao Lucro: Como Vender nas Redes Sociais",
+  "t": "Ep. 10 - Dicas para Criar Vídeos Impactantes",
+  "d": ""
+ },
+ {
+  "n": 264,
+  "curso": "PAR",
+  "id": "2453",
+  "mod": "Do Like ao Lucro: Como Vender nas Redes Sociais",
+  "t": "Ep. 11 - Dominando o Carrossel",
+  "d": ""
+ },
+ {
+  "n": 265,
+  "curso": "PAR",
+  "id": "2454",
+  "mod": "Do Like ao Lucro: Como Vender nas Redes Sociais",
+  "t": "Ep. 12 - Dominando a Arte dos Manifestos",
+  "d": ""
+ },
+ {
+  "n": 266,
+  "curso": "PAR",
+  "id": "2455",
+  "mod": "Do Like ao Lucro: Como Vender nas Redes Sociais",
+  "t": "Ep. 13 - Elevando a Consciência do seu Público",
+  "d": ""
+ },
+ {
+  "n": 267,
+  "curso": "PAR",
+  "id": "2456",
+  "mod": "Do Like ao Lucro: Como Vender nas Redes Sociais",
+  "t": "Ep. 14 - A Arte do Post de Oferta",
+  "d": ""
+ },
+ {
+  "n": 268,
+  "curso": "PAR",
+  "id": "2457",
+  "mod": "Do Like ao Lucro: Como Vender nas Redes Sociais",
+  "t": "Ep. 15 - Desvendando a Arte da Oferta",
+  "d": ""
+ },
+ {
+  "n": 269,
+  "curso": "PAR",
+  "id": "2458",
+  "mod": "Do Like ao Lucro: Como Vender nas Redes Sociais",
+  "t": "Ep. 16 - Minha Jornada nas Redes Sociais",
+  "d": ""
+ },
+ {
+  "n": 270,
+  "curso": "PAR",
+  "id": "2459",
+  "mod": "Do Like ao Lucro: Como Vender nas Redes Sociais",
+  "t": "Ep. 17 - Como Planejar, Criar e Produzir Conteúdo Eficaz",
+  "d": ""
+ },
+ {
+  "n": 271,
+  "curso": "PAR",
+  "id": "2460",
+  "mod": "Do Like ao Lucro: Como Vender nas Redes Sociais",
+  "t": "Ep. 18 - Analisando Métricas para Crescer nas Redes",
+  "d": ""
+ },
+ {
+  "n": 272,
+  "curso": "PAR",
+  "id": "2461",
+  "mod": "Do Like ao Lucro: Como Vender nas Redes Sociais",
+  "t": "Ep. 19 - Vender Produtos Físicos nas Redes",
+  "d": ""
+ },
+ {
+  "n": 273,
+  "curso": "PAR",
+  "id": "2462",
+  "mod": "Do Like ao Lucro: Como Vender nas Redes Sociais",
+  "t": "Ep. 20 - A Arte de Vender Serviços",
+  "d": ""
+ },
+ {
+  "n": 274,
+  "curso": "PAR",
+  "id": "2463",
+  "mod": "Do Like ao Lucro: Como Vender nas Redes Sociais",
+  "t": "Ep. 21 - A Última Lição",
+  "d": ""
+ },
+ {
+  "n": 275,
+  "curso": "PAR",
+  "id": "2791",
+  "mod": "I.A. na Prática",
+  "t": "Ep. 01 - O Mundo das Inteligências Artificiais",
+  "d": ""
+ },
+ {
+  "n": 276,
+  "curso": "PAR",
+  "id": "2792",
+  "mod": "I.A. na Prática",
+  "t": "Ep. 02 - Como as I.A. Generativas Funcionam",
+  "d": ""
+ },
+ {
+  "n": 277,
+  "curso": "PAR",
+  "id": "2793",
+  "mod": "I.A. na Prática",
+  "t": "Ep. 03 - As Principais I.A.",
+  "d": ""
+ },
+ {
+  "n": 278,
+  "curso": "PAR",
+  "id": "2794",
+  "mod": "I.A. na Prática",
+  "t": "Ep. 04 - Engenharia de Prompt",
+  "d": ""
+ },
+ {
+  "n": 279,
+  "curso": "PAR",
+  "id": "2795",
+  "mod": "I.A. na Prática",
+  "t": "Ep. 05 - Como Gerar Imagens e Vídeos",
+  "d": ""
+ },
+ {
+  "n": 280,
+  "curso": "PAR",
+  "id": "2796",
+  "mod": "I.A. na Prática",
+  "t": "Ep. 06 - Como Gerar Áudios e Músicas",
+  "d": ""
+ },
+ {
+  "n": 281,
+  "curso": "PAR",
+  "id": "2797",
+  "mod": "I.A. na Prática",
+  "t": "Ep. 07 - Chegou a sua Hora de Praticar",
+  "d": ""
+ },
+ {
+  "n": 282,
+  "curso": "PAR",
+  "id": "2798",
+  "mod": "I.A. na Prática",
+  "t": "Ep. 08 - Agente d’O Corpo Explica",
+  "d": ""
+ },
+ {
+  "n": 283,
+  "curso": "LIVE",
+  "id": "2114",
+  "mod": "7 Passos para se tornar um Analista Protagonista",
+  "t": "7 Passos para se tornar um Analista Protagonista",
+  "d": ""
+ },
+ {
+  "n": 284,
+  "curso": "LIVE",
+  "id": "2171",
+  "mod": "Escolhas e decisões que fazemos no dia a dia",
+  "t": "Escolhas e decisões que fazemos no dia a dia",
+  "d": ""
+ },
+ {
+  "n": 285,
+  "curso": "LIVE",
+  "id": "2272",
+  "mod": "A Ciência da Análise Corporal",
+  "t": "A Ciência da Análise Corporal",
+  "d": "2:39:04"
+ },
+ {
+  "n": 286,
+  "curso": "LIVE",
+  "id": "2278",
+  "mod": "Produtividade e Foco para ser um Analista de Sucesso",
+  "t": "Produtividade e Foco para ser um Analista de Sucesso",
+  "d": "2:59:36"
+ }
+]
